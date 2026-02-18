@@ -20,3 +20,7 @@ I hope to learn collaborative development workflows, version control best practi
 
 ## Fun Fact
 I enjoy solving coding challenges and continuously improving my technical skills.
+i like to hear music,my long term goal is to become an software engneer in big tcs company.
+
+## short term goal
+to get good cgpa in my btech programme
